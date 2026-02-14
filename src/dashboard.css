@@ -1,0 +1,45 @@
+/* Dashboard page */
+.dashboard-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* Profile card */
+.profile-card {
+  width: 350px;
+  background: white;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.profile-card h2 {
+  margin-bottom: 15px;
+}
+
+.profile-info {
+  margin: 10px 0;
+  font-size: 15px;
+  color: #444;
+}
+
+/* Logout button */
+.logout-btn {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  background: #667eea;
+  border: none;
+  color: white;
+  font-size: 15px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background: #5563d6;
+}
